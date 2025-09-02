@@ -1,0 +1,220 @@
+.fondo{
+    position: fixed;
+                                             top: 0;
+                                             left: 0;
+                                             width: 100vw;
+                                             height: 100vh;
+                                             object-fit: cover;
+                                             z-index: -1;
+}
+ 
+    
+
+.logo{
+    border-bottom: 848;
+    border: right 11px;
+    border: left 1227;
+    border-top: 15;
+      width: 20%;
+    
+    flex-shrink: 0;
+    aspect-ratio: 202/161;
+        
+}
+
+
+
+
+.contenedor {
+    
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+  padding: 10px;
+  align-content: center;
+  justify-content: center;
+  
+   place-items: center;
+
+   font-size: 22px;
+   border-radius: var(--sds-size-radius-200);
+    border: var(--sds-size-stroke-border) solid var(--sds-color-border-brand-default);
+    background: rgba(44, 44, 44, 0.80);
+   font-family: "Big Shoulders Inline", sans-serif;
+   margin: 20px;
+
+  
+  
+
+  
+}
+
+
+
+
+/* 🔽 Estilo específico para los <a> dentro del contenedor */
+.contenedor a {
+  text-decoration: none;
+  color: #ecd4d4;
+  transition: color 0.3s ease; /* Transición suave */
+}
+
+
+
+.contenedor a:hover {
+  color: #ffffff; /* Cambia a blanco al pasar el mouse */
+}
+
+
+/* BARRA SUPERIOR DERECHA */
+.barra-superior {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Busqueda */
+.busqueda {
+  display: flex;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+  padding: 8px 16px;
+}
+
+.busqueda input {
+  background: transparent;
+  border: none;
+  outline: none;
+    font-family: "Big Shoulders Inline", sans-serif;
+  font-size: 60px;
+
+  color: white;
+  font-size: 18px;
+  width: 200px;
+}
+
+/* Íconos */
+.icono {
+  display: flex;  
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+}
+
+
+
+
+h1{
+
+    display: flex;
+  margin: 40px;
+  gap: 15vh;
+  
+  font-family: "Big Shoulders Inline", sans-serif;
+  font-size: 40px;
+
+  font-weight: 500;
+  left: 150px;
+  color: white;
+
+
+
+
+} 
+
+
+.ig {
+    
+    width: 5%;
+}
+
+
+.cajas{
+
+     width: 200px;
+     height: 30px;
+    border-radius: var(--sds-size-radius-200);
+    border: var(--sds-size-stroke-border) solid var(--sds-color-border-brand-default);
+    background: rgba(44, 44, 44, 0.80);
+    text-align: center;
+    color: white;
+    font-family: "Big Shoulders Inline", sans-serif;
+      font-size: 20px;
+  
+    
+    margin: 20px;
+    
+    
+}
+.padding-box {
+  display: flex;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+  
+
+}
+
+
+
+
+
+.padding-box2{
+  display: flex;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+  
+}
+.cajas2{
+    width: 200px;
+    height: 300px;
+    background: rgba(217, 217, 217, 0.60);
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25) inset;
+    display: flex;
+
+  
+    
+    margin: 20px;
+}
+
+.cajas2 img{
+    max-width: 100%;    /* no se deforma */
+  max-height: 100%;
+  object-fit: contain; /* mantiene proporciones */
+}
+/*
+.cuadro1{     
+           width: 422px;
+height: 567px;
+flex-shrink: 0;
+background: rgba(217, 217, 217, 0.60);
+box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25) inset;
+        }
+*/
+/*.DTG{   
+        display: flex;
+width: 422px;
+height: 106px;
+padding: var(--sds-size-space-300);
+font-family: "Big Shoulders Inline", sans-serif;
+justify-content: center;
+align-items: center;
+gap: var(--sds-size-space-200);
+flex-shrink: 0;
+border-radius: var(--sds-size-radius-200);
+border: var(--sds-size-stroke-border) solid var(--sds-color-border-brand-default);
+background: rgba(44, 44, 44, 0.80);
+}*/
+
+/*.pared{
+        width: 20px;
+        height: 82.5px;
+        flex-shrink: 0;
+        fill: #4E4747;
+}
+
+*/
